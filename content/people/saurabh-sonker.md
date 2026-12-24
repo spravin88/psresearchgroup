@@ -9,7 +9,7 @@ type: "member"
 
 image: "/images/team/saurabh-sonker.jpg"
 
-research: "Laser cladding of ferrous-complex concentrated alloys"
+research: "Laser cladding of ferrous complex concentrated alloys"
 
 education: "M.Tech, MNIT Allahabad"
 

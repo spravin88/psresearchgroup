@@ -1,8 +1,8 @@
 ---
 title: "Manual Polishing Station"
-weight: 4.5
+weight: 5
 image: "/images/facilities/manual-polishing-1.jpg"
 category: "Sample Preparation"
 ---
 
-- **Use:** Manual paper polishing area for sample preparation
+Manual paper polishing for sample preparation.

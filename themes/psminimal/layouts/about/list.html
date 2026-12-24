@@ -34,29 +34,7 @@
 
                 </p>
 
-                {{ with .Params.profiles }}
-
-                <div class="profile-links">
-
-                    {{ range . }}
-
-                        {{ if .url }}
-
-                        <a href="{{ .url }}"
-                           target="_blank"
-                           rel="noopener">
-
-                            {{ .title }}
-
-                        </a>
-
-                        {{ end }}
-
-                    {{ end }}
-
-                </div>
-
-                {{ end }}
+                
 
             </div>
 
@@ -104,16 +82,7 @@
 
         <div class="section-header">
 
-            <h2>About Me</h2>
-
-            <p>
-
-                Advancing the science and engineering of
-                compositionally complex alloys through
-                computational design, innovative processing,
-                and microstructure–property relationships.
-
-            </p>
+            <h2>Biography</h2>
 
         </div>
 
@@ -125,40 +94,6 @@
 
             </div>
 
-            <aside class="quick-facts">
-
-                <h3>
-
-                    Quick Facts
-
-                </h3>
-
-                <dl>
-
-                    {{ range .Params.quick_facts }}
-
-                    <div class="fact-item">
-
-                        <dt>
-
-                            {{ .label }}
-
-                        </dt>
-
-                        <dd>
-
-                            {{ .value }}
-
-                        </dd>
-
-                    </div>
-
-                    {{ end }}
-
-                </dl>
-
-            </aside>
-
         </div>
 
     </div>
@@ -168,65 +103,6 @@
 <!-- ==========================================================
      RESEARCH INTERESTS
 =========================================================== -->
-
-<section class="block block-alt">
-
-    <div class="container">
-
-        <div class="section-header">
-
-            <h2>Research Interests</h2>
-
-            <p>
-
-                My research integrates computational alloy design,
-                advanced processing routes, and detailed
-                microstructural characterization to develop
-                next-generation structural metallic materials.
-
-            </p>
-
-        </div>
-
-        <div class="research-interest-grid">
-
-            {{ range .Params.research_interests }}
-
-            <article class="research-interest-card">
-
-                <div class="card-accent"></div>
-
-                <h3>
-
-                    {{ .title }}
-
-                </h3>
-
-                <p>
-
-                    {{ .description }}
-
-                </p>
-
-            </article>
-
-            {{ end }}
-
-        </div>
-
-        <div class="section-footer">
-
-            <a href="/research/" class="btn btn-outline">
-
-                Explore Research →
-
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
 
 <!-- ==========================================================
      ACADEMIC JOURNEY
@@ -238,57 +114,18 @@
 
         <div class="section-header">
 
-            <h2>Academic Journey</h2>
-
-            <p>
-
-                My academic journey spans research,
-                teaching, and international collaborations
-                in metallurgy and materials science.
-
-            </p>
+            <h2>Education and Positions</h2>
 
         </div>
 
-        <div class="career-timeline">
-
+        <table class="career-table">
             {{ range .Params.career }}
-
-            <article class="career-item">
-
-                <div class="career-marker">
-
-                    <span></span>
-
-                </div>
-
-                <div class="career-year">
-
-                    {{ .year }}
-
-                </div>
-
-                <div class="career-content">
-
-                    <h3>
-
-                        {{ .title }}
-
-                    </h3>
-
-                    <h4>
-
-                        {{ .organization }}
-
-                    </h4>
-
-                </div>
-
-            </article>
-
+            <tr>
+                <td>{{ .year }}</td>
+                <td><strong>{{ .title }}</strong><br>{{ .organization }}</td>
+            </tr>
             {{ end }}
-
-        </div>
+        </table>
 
     </div>
 
@@ -305,14 +142,6 @@
         <div class="section-header">
 
             <h2>Professional Service</h2>
-
-            <p>
-
-                Contributing to the global materials science community
-                through editorial responsibilities and peer-review
-                activities.
-
-            </p>
 
         </div>
 
@@ -364,13 +193,6 @@
 
             <h2>Honors & Awards</h2>
 
-            <p>
-
-                Recognition and support received across fellowships,
-                research, publications, and presentations.
-
-            </p>
-
         </div>
 
         <div class="info-card-grid">
@@ -405,92 +227,6 @@
 
         </div>
 
-        <h3 class="achievement-strip-label">Featured Recognition</h3>
-
-        <div class="achievement-strip achievement-strip-pair">
-            <img src="/images/research-highlights/10-asn-feature.jpg" alt="Review article featured in Advanced Science News" onclick="openLightbox(0)">
-            <img src="/images/research-highlights/11-top2percent-award.jpg" alt="Stanford / Elsevier Top 2% Scientists listing" onclick="openLightbox(1)">
-        </div>
-
-    </div>
-
-</section>
-
-<div class="lightbox-overlay" id="lightbox" onclick="closeLightbox(event)">
-    <button class="lightbox-close" onclick="closeLightbox(event)">&times;</button>
-    <button class="lightbox-nav lightbox-prev" onclick="navLightbox(event, -1)">&#10094;</button>
-    <img id="lightbox-img" src="" alt="" onclick="event.stopPropagation()">
-    <button class="lightbox-nav lightbox-next" onclick="navLightbox(event, 1)">&#10095;</button>
-</div>
-
-<script>
-var lightboxImages = [
-    "/images/research-highlights/10-asn-feature.jpg",
-    "/images/research-highlights/11-top2percent-award.jpg"
-];
-var lightboxIndex = 0;
-
-function openLightbox(index) {
-    lightboxIndex = index;
-    document.getElementById('lightbox-img').src = lightboxImages[lightboxIndex];
-    document.getElementById('lightbox').classList.add('open');
-}
-function closeLightbox(e) {
-    if (e) e.stopPropagation();
-    document.getElementById('lightbox').classList.remove('open');
-}
-function navLightbox(e, direction) {
-    if (e) e.stopPropagation();
-    lightboxIndex = (lightboxIndex + direction + lightboxImages.length) % lightboxImages.length;
-    document.getElementById('lightbox-img').src = lightboxImages[lightboxIndex];
-}
-document.addEventListener('keydown', function(e) {
-    var lb = document.getElementById('lightbox');
-    if (!lb.classList.contains('open')) return;
-    if (e.key === 'Escape') closeLightbox();
-    if (e.key === 'ArrowLeft') navLightbox(null, -1);
-    if (e.key === 'ArrowRight') navLightbox(null, 1);
-});
-</script>
-
-<!-- ==========================================================
-     CURRICULUM VITAE
-=========================================================== -->
-
-<section class="block cv-section">
-
-    <div class="container">
-
-        <div class="cv-card">
-
-            <h2>
-
-                Curriculum Vitae
-
-            </h2>
-
-            <p>
-
-                My curriculum vitae provides a comprehensive overview
-                of my academic career, research contributions,
-                publications, funded projects, teaching activities,
-                professional service, and awards.
-
-            </p>
-
-            {{ with .Params.cv }}
-
-            <a href="{{ . }}"
-               class="btn btn-primary"
-               target="_blank">
-
-                Download CV
-
-            </a>
-
-            {{ end }}
-
-        </div>
 
     </div>
 

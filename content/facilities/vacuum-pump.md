@@ -1,8 +1,8 @@
 ---
 title: "Vacuum Pump"
-weight: 6.5
+weight: 11
 image: "/images/facilities/vacuum-pump.jpg"
-category: "Processing Facilities"
+category: "Other Equipment"
 ---
 
-- **Use:** Maintains vacuum in the desiccator used for sample storage
+Portable diaphragm pump, used with 300 mm vacuum desiccators for sample storage.

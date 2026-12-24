@@ -22,16 +22,7 @@
             Research Team
         </h1>
 
-        <p>
-            Meet the researchers advancing high-performance structural alloys
-            through computational materials engineering, advanced processing,
-            and experimental characterization.
-        </p>
 
-    </div>
-
-    <div class="hero-image">
-        <img src="/images/home-hero.jpg" alt="Dr. Praveen Sathiyamoorthi with research group members" class="hero-team-photo">
     </div>
 
 </section>
@@ -63,7 +54,7 @@
 
         <div class="pi-content">
 
-            <h3>{{ .Params.name }}</h3>
+            <h3><a href="{{ "/about/" | relURL }}">{{ .Params.name }}</a></h3>
 
             <div class="pi-role">
 
@@ -71,78 +62,17 @@
 
             </div>
 
-            <p class="pi-bio">
+            <p>M.S. &amp; Ph.D. (Dual Degree), IIT Madras. Research positions at POSTECH, South Korea (2017–2022). Joined IIT (BHU) in 2022.</p>
 
-                {{ .Params.bio }}
+            <p>Research: processing, microstructure, and mechanical behavior of compositionally complex alloys, including medium- and high-entropy alloys.</p>
 
+            <p class="pi-links">
+                <a href="mailto:praveen.met@iitbhu.ac.in">praveen.met@iitbhu.ac.in</a>
+                <a href="https://scholar.google.com/citations?user=v745JdMAAAAJ&amp;hl=en">Google Scholar</a>
+                <a href="https://orcid.org/0000-0001-8803-3509">ORCID</a>
+                <a href="{{ "/about/" | relURL }}">Read more</a>
             </p>
 
-            <div class="pi-tagline">
-
-                {{ range .Params.tagline }}
-                    <span class="pi-tag">{{ . }}</span>
-                {{ end }}
-
-            </div>
-
-            <div class="pi-links">
-
-    <div class="pi-links-primary">
-
-        <a class="btn-primary"
-           href="{{ .Params.faculty }}"
-           target="_blank">
-
-            Faculty Profile
-
-        </a>
-
-        <a class="btn-primary"
-           href="{{ .Params.scholar }}"
-           target="_blank">
-
-            Google Scholar
-
-        </a>
-
-    </div>
-
-    <div class="pi-links-secondary">
-
-        <a href="{{ .Params.orcid }}" target="_blank">
-            ORCID
-        </a>
-         <span>•</span>
-        <a href="{{ .Params.wos }}" target="_blank">
-            Web of Science
-        </a>
-          <span>•</span>
-        <a href="{{ .Params.linkedin }}" target="_blank">
-            LinkedIn
-        </a>
-
-    </div>
-
-</div>
-
-            <div class="pi-stats">
-
-                <div class="pi-stat">
-                    <span>{{ .Params.stats.publications }}+</span>
-                    <small>Publications</small>
-                </div>
-
-                <div class="pi-stat">
-                    <span>{{ .Params.stats.hindex }}</span>
-                    <small>H-index</small>
-                </div>
-
-                <div class="pi-stat">
-                    <span>{{ .Params.stats.bookchapters }}</span>
-                    <small>Book Chapters</small>
-                </div>
-
-            </div>
 
         </div>
 
@@ -168,9 +98,8 @@
 
         <p>
 
-              Researchers contributing to computational alloy design,
-              additive manufacturing, laser cladding, and advanced
-              structural materials.
+              Researchers contributing to alloy processing,
+              additive manufacturing, laser cladding, and structural materials.
 
         </p>
 
@@ -199,11 +128,7 @@
 
             <div class="team-body">
 
-                <h3>
-
-                    {{ .Params.name }}
-
-                </h3>
+                <h3>{{ if .Params.linkedin }}<a href="{{ .Params.linkedin }}" target="_blank" rel="noopener">{{ .Params.name }}</a>{{ else }}{{ .Params.name }}{{ end }}</h3>
 
                 <div class="member-role">
 
@@ -217,18 +142,6 @@
 
                 </p>
 
-                {{ with .Params.supervision }}
-
-                <div class="member-supervision">
-
-                    <strong>Supervision:</strong><br>
-
-                    {{ . | safeHTML }}
-
-                </div>
-
-                {{ end }}
-
                 {{ with .Params.education }}
 
                 <div class="member-education">
@@ -241,28 +154,19 @@
 
                 {{ end }}
 
-                <div class="member-links">
+            {{ with .Params.supervision }}
 
-                    {{ with .Params.email }}
+                <div class="member-supervision">
 
-                    <a href="mailto:{{ . }}">
-                        Email
-                    </a>
+                    <strong>Main Supervisor:</strong><br>
 
-                    {{ end }}
-
-                    {{ with .Params.linkedin }}
-
-                    <a href="{{ . }}"
-                       target="_blank">
-                        LinkedIn
-                    </a>
-
-                    {{ end }}
+                    {{ . | safeHTML }}
 
                 </div>
 
-            </div>
+                {{ end }}
+
+                </div>
 
         </article>
 
@@ -315,37 +219,13 @@
 </section>
 {{ end }}
 
-<!-- =========================
-     Join Group
-========================== -->
-
-<section class="block">
-
-    <div class="join-card">
-
-        <h2>
-
-            Join Our Research Group
-
-        </h2>
-
-        <p>
-
-            We welcome highly motivated students interested in
-            computational materials engineering, advanced structural
-            alloys, additive manufacturing, and surface engineering.
-
-        </p>
-
-        <a class="btn"
-           href="/contact/">
-
-            Explore Opportunities
-
-        </a>
-
-    </div>
-
+{{ with .Site.GetPage "/alumni" }}
+<section class="block" id="alumni">
+<div class="section-header"><h2>Alumni</h2></div>
+{{ partial "alumni-section.html" (dict "title" "Research Staff and Scholars" "pages" (where .Pages "Params.category" "Research Staff")) }}
+{{ partial "alumni-section.html" (dict "title" "M.Tech Students" "pages" (where .Pages "Params.category" "M.Tech")) }}
+{{ partial "alumni-section.html" (dict "title" "Undergraduate Students" "pages" (where .Pages "Params.category" "Undergraduate")) }}
 </section>
+{{ end }}
 
 {{ end }}

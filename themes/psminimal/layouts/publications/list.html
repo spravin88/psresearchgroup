@@ -18,9 +18,7 @@
 
         <p>
             A complete record of Dr. Sathiyamoorthi's peer-reviewed journal articles,
-            book chapters, and conference proceedings, published in leading
-            international journals and conferences over the course of his PhD and
-            postdoctoral career.
+            book chapters, and conference proceedings, mainly from his PhD and postdoctoral research.
         </p>
 
     </div>
@@ -31,88 +29,6 @@
      Publication Highlights
 ====================================== -->
 
-<section class="section publication-highlights">
-
-    <div class="container">
-
-    <div class="section-header">
-
-        <h2>
-            Research Output at a Glance
-        </h2>
-
-        <p>
-            Peer-reviewed publications from Dr. Sathiyamoorthi's PhD and postdoctoral
-            research, spanning high-entropy alloys, severe plastic deformation,
-            additive manufacturing, and mechanical behavior.
-        </p>
-
-    </div>
-
-    <div class="highlights-grid">
-
-        <div class="highlight-card">
-
-            <div class="highlight-number">
-                50+
-            </div>
-
-            <h3>Publications</h3>
-
-            <p>
-                Peer-reviewed journal articles, book chapters, and conference papers.
-            </p>
-
-        </div>
-
-        <div class="highlight-card">
-
-            <div class="highlight-number">
-                10+
-            </div>
-
-            <h3>Journals</h3>
-
-            <p>
-                Research published across internationally recognized journals.
-            </p>
-
-        </div>
-
-        <div class="highlight-card">
-
-            <div class="highlight-number">
-                2012–
-            </div>
-
-            <h3>Research Journey</h3>
-
-            <p>
-                Continuous scholarly contributions spanning multiple research themes.
-            </p>
-
-        </div>
-
-        <div class="highlight-card">
-
-            <div class="highlight-number">
-                4
-            </div>
-
-            <h3>Research Areas</h3>
-
-            <p>
-                High Entropy Alloys, High Pressure Torsion, Additive Manufacturing, Tensile plastic deformation behavior
-            </p>
-
-        </div>
-
-    </div>
-
-    </div>
-
-</section>
-
 <!-- =====================================
      Complete Publication List
 ====================================== -->
@@ -120,20 +36,6 @@
 <section class="section publication-list">
 
     <div class="container">
-
-    <div class="section-header">
-
-        <h2>
-            Publications
-        </h2>
-
-        <p>
-            Publications are updated as new work is accepted. Full record also
-            available on
-            <a href="{{ .Site.Params.googleScholar }}" target="_blank" rel="noopener">Google Scholar</a>.
-        </p>
-
-    </div>
 
     <div class="pub-group-title">Journal Articles</div>
 
@@ -209,60 +111,5 @@
 <!-- =====================================
      Research Profiles
 ====================================== -->
-
-<section class="section research-profiles">
-
-    <div class="container">
-
-    <div class="section-header">
-
-        <h2>
-            Explore Our Research
-        </h2>
-
-        <p>
-            Access complete publication records, citation metrics,
-            and researcher profiles through the platforms below.
-        </p>
-
-    </div>
-
-    <div class="profile-links">
-
-        <a href="{{ .Site.Params.googleScholar }}"
-           target="_blank"
-           rel="noopener">
-            Google Scholar
-        </a>
-
-        {{ with .Site.Params.orcid }}
-        <a href="{{ . }}"
-           target="_blank"
-           rel="noopener">
-            ORCID
-        </a>
-        {{ end }}
-
-        {{ with .Site.Params.scopus }}
-        <a href="{{ . }}"
-           target="_blank"
-           rel="noopener">
-            Scopus
-        </a>
-        {{ end }}
-
-        {{ with .Site.Params.researchgate }}
-        <a href="{{ . }}"
-           target="_blank"
-           rel="noopener">
-            ResearchGate
-        </a>
-        {{ end }}
-
-    </div>
-
-    </div>
-
-</section>
 
 {{ end }}

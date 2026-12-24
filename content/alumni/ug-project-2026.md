@@ -6,7 +6,7 @@ category: "Undergraduate"
 
 name: "Manish Kumar, Muhammad Kaif, Rushi Khedkar"
 
-research: "Tensile behavior of dual-phase ferrous-complex concentrated alloys"
+research: "Tensile behavior of dual-phase ferrous complex concentrated alloys"
 
 year: 2026
 

@@ -1,6 +1,7 @@
 ---
 title: "Computational Materials Engineering"
 type: "area"
+draft: true
 weight: 1
 
 summary: "Designs high-performance structural alloys through CALPHAD-guided composition and phase stability optimization."

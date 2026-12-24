@@ -2,9 +2,9 @@
 
 <section class="hero hero-page">
   <div class="hero-content">
-    <div class="section-label">LIFE IN THE LAB</div>
+    <div class="section-label">PHOTOS</div>
     <h1>Gallery</h1>
-    <p>Moments from conferences, workshops, and life in the lab.</p>
+    <p>Photos from conferences, workshops, and the laboratory.</p>
   </div>
 </section>
 
@@ -12,7 +12,6 @@
   <div class="container">
 
     {{ $categories := .Site.Data.gallery.categories }}
-    {{ $teamSlug := "team-moments" }}
 
     <!-- Build a map of slug -> image list, and slug -> title, for JS lightbox nav -->
     {{ $albumImages := dict }}
@@ -31,42 +30,22 @@
       {{ $albumTitles = merge $albumTitles (dict $slug $title) }}
     {{ end }}
 
-    <!-- LEVEL 1: top cards -->
+    <!-- LEVEL 1: all albums -->
     <div id="gallery-level-1" class="gallery-level">
-      <div class="gallery-toplevel-grid">
-
-        <div class="gallery-toplevel-card" onclick="showAlbum('{{ $teamSlug }}', 'level1')">
-          <img src="/images/gallery/team-moments/group-picture.jpg" alt="Team Moments" class="gallery-toplevel-thumb-team">
-          <h3>Team Moments</h3>
-        </div>
-
-        <div class="gallery-toplevel-card" onclick="showLevel('gallery-level-2')">
-          <img src="/images/gallery/iim-atm-2025/photo-01.jpg" alt="Conferences">
-          <h3>Conferences</h3>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- LEVEL 2: conference album picker -->
-    <div id="gallery-level-2" class="gallery-level" style="display:none;">
-      <button class="gallery-back" onclick="showLevel('gallery-level-1')">&larr; Back</button>
       <div class="gallery-album-grid">
         {{ range $categories }}
-        {{ if ne .slug $teamSlug }}
         {{ $files := index $albumImages .slug }}
-        <div class="gallery-album-card" onclick="showAlbum('{{ .slug }}', 'level2')">
+        <div class="gallery-album-card" onclick="showAlbum('{{ .slug }}', 'level1')">
           {{ if $files }}
-          <img src="{{ index $files 0 }}" alt="{{ .title }}">
+          <img src="{{ index $files 0 }}" loading="lazy" alt="{{ .title }}">
           {{ end }}
           <h4>{{ .title }}</h4>
         </div>
         {{ end }}
-        {{ end }}
       </div>
     </div>
 
-    <!-- LEVEL 3: photo grids, one per album -->
+    <!-- LEVEL 2: photo grids, one per album -->
     {{ range $categories }}
     <div id="album-{{ .slug }}" class="gallery-level gallery-photos" style="display:none;">
       <button class="gallery-back" onclick="backFromAlbum('{{ .slug }}')">&larr; Back</button>
@@ -94,10 +73,10 @@
 
 <script>
 const albumImages = {{ $albumImages | jsonify | safeJS }};
-const albumBack = {}; // slug -> where "Back" should go: 'level1' (Team Moments) or 'level2' (Conferences)
+const albumBack = {}; // slug -> where "Back" goes
 
 {{ range $categories }}
-albumBack["{{ .slug }}"] = {{ if eq .slug $teamSlug }}"gallery-level-1"{{ else }}"gallery-level-2"{{ end }};
+albumBack["{{ .slug }}"] = "gallery-level-1";
 {{ end }}
 
 let currentAlbum = null;

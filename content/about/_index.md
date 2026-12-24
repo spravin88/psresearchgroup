@@ -9,7 +9,7 @@ department: "Department of Metallurgical Engineering"
 
 institution: "Indian Institute of Technology (BHU) Varanasi"
 
-photo: "/images/team/praveen.jpg"
+photo: "/images/team/praveen-profile-2026.jpg"
 
 email: "praveen.met@iitbhu.ac.in"
 
@@ -29,20 +29,6 @@ profiles:
   - title: "ResearchGate"
     url: "https://www.researchgate.net/profile/Praveen-Sathiyamoorthi"
 
-stats:
-
-  - value: "50"
-    label: "Journal Publications"
-
-  - value: "37"
-    label: "H-index"
-
-  - value: "2"
-    label: "Book Chapters"
-
-  - value: "9"
-    label: "Invited Talks"
-
 quick_facts:
 
   - label: "Joined IIT (BHU)"
@@ -58,7 +44,7 @@ quick_facts:
     value: "Compositionally Complex Alloys"
 
   - label: "Research Approach"
-    value: "Computational Alloy Design + Advanced Processing"
+    value: "Alloy Processing + Characterization"
 
 research_interests:
 
@@ -164,6 +150,8 @@ awards:
 
       - "Institute Research Award, IIT Madras (2015)"
 
+      - "Listed in the Stanford/Elsevier Top 2% Scientists list (2021–2024)"
+
   - category: "Publication Awards"
 
     items:
@@ -171,6 +159,8 @@ awards:
       - "Best Article Award, Advanced Engineering Materials (2018)"
 
       - "Topmost Cited Article Award, Advanced Engineering Materials (2018–2019)"
+
+      - "Review article featured in Advanced Science News (2017)"
 
   - category: "Presentation Awards"
 
@@ -190,10 +180,11 @@ awards:
 
       - "IIM Swarna Jayanti Endowment Fund (2014)"
 
-cv: "/files/CV.pdf"
+
+
 
 ---
 
-Dr. Praveen Sathiyamoorthi is an Assistant Professor in the Department of Metallurgical Engineering at the Indian Institute of Technology (BHU) Varanasi. His research integrates computational alloy design, thermodynamic modelling, and advanced processing techniques with detailed microstructural characterization to establish processing–structure–property relationships in compositionally complex alloys, including medium- and high-entropy alloys. Through this multidisciplinary approach, his group aims to accelerate the development of next-generation metallic materials with improved strength, ductility, damage tolerance, and cryogenic performance.
+Dr. Praveen Sathiyamoorthi is an Assistant Professor in the Department of Metallurgical Engineering at the Indian Institute of Technology (BHU) Varanasi. His research uses processing and microstructural characterization, supported by thermodynamic calculations, to study processing–structure–property relationships in compositionally complex alloys, including medium- and high-entropy alloys. His group aims to develop metallic materials with improved strength, ductility, damage tolerance, and cryogenic performance.
 
-Prior to joining IIT (BHU) in 2022, he held successive research positions at Pohang University of Science and Technology (POSTECH), South Korea — as Postdoctoral Research Fellow, Research Assistant Professor, and Research Associate Professor — where he worked extensively on advanced structural alloys and deformation mechanisms. He obtained his M.S. & Ph.D. (Dual Degree) in Metallurgical and Materials Engineering from IIT Madras. His work has resulted in numerous high-impact journal publications, invited talks, book chapters, and editorial contributions to leading international journals in materials science.
+Prior to joining IIT (BHU) in 2022, he held successive research positions at Pohang University of Science and Technology (POSTECH), South Korea — as Postdoctoral Research Fellow, Research Assistant Professor, and Research Associate Professor — where he worked on structural alloys and deformation mechanisms. He obtained his M.S. & Ph.D. (Dual Degree) in Metallurgical and Materials Engineering from IIT Madras. His work includes journal publications, invited talks, book chapters, and editorial service for international journals in materials science.

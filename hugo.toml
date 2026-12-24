@@ -1,6 +1,6 @@
 baseURL = "https://www.psresearchgroup.com/"
 languageCode = "en-us"
-title = "Praveen Sathiyamoorthi's Research Group"
+title = "PS Research Group"
 theme = "psminimal"
 disableKinds = ["taxonomy", "term"]
 enableRobotsTXT = true
@@ -11,7 +11,7 @@ enableRobotsTXT = true
   institute = "IIT (BHU) Varanasi"
   email = "praveen.met@iitbhu.ac.in"
   googleScholar = "https://scholar.google.com/citations?user=v745JdMAAAAJ&hl=en"
-  description = "The PS Research Group develops advanced structural materials through computational materials engineering, thermodynamic modelling, additive manufacturing, surface engineering, and experimental characterization."
+  description = "Our group develops Fe-based complex concentrated alloys (Fe-CCAs) for structural applications. We process these alloys by additive manufacturing, laser cladding, and thermomechanical treatment, and study how each route changes their microstructure."
   images = ["/images/home-hero.jpg"]
   [menu]
 
@@ -19,11 +19,6 @@ enableRobotsTXT = true
 name = "Home"
 url = "/"
 weight = 1
-
-[[menu.main]]
-name = "About"
-url = "/about/"
-weight = 2
 
 [[menu.main]]
 name = "Research"
@@ -61,11 +56,7 @@ url = "/gallery/"
 weight = 9
 
 [[menu.main]]
-name = "Alumni"
-url = "/alumni/"
-weight = 10
+name = "Join Us"
+url = "/join/"
+weight = 12
 
-[[menu.main]]
-name = "Contact"
-url = "/contact/"
-weight = 11

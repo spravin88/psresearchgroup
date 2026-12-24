@@ -16,17 +16,9 @@
             Research Facilities
         </h1>
 
-        <p>
-            Our laboratory combines computational tools and experimental equipment
-            for alloy design, materials processing, characterization, and mechanical
-            testing to support cutting-edge research in structural materials.
-        </p>
 
     </div>
 
-    <div class="hero-image">
-        <img src="/images/facilities/hero-montage.jpg" alt="Key laboratory instruments">
-    </div>
 
 </section>
 
@@ -41,23 +33,20 @@
         <div class="section-header">
 
             <h2>
-                Where We Work
+                Laboratory Spaces
             </h2>
-
-            <p>
-                A look at the group's working and sample preparation spaces.
-            </p>
 
         </div>
 
-        <div class="lab-photo-grid">
-            <img src="/images/lab/sitting-1.jpg" alt="Sitting area" onclick="openLightbox(this.src)">
-            <img src="/images/lab/sitting-2.jpg" alt="Sitting area" onclick="openLightbox(this.src)">
-            <img src="/images/lab/sitting-3.jpg" alt="Sitting area" onclick="openLightbox(this.src)">
-            <img src="/images/lab/working-1.jpg" alt="Working area" onclick="openLightbox(this.src)">
-            <img src="/images/lab/working-2.jpg" alt="Working area" onclick="openLightbox(this.src)">
-            <img src="/images/lab/working-3.jpg" alt="Working area" onclick="openLightbox(this.src)">
-            <img src="/images/lab/working-4.jpg" alt="Working area" onclick="openLightbox(this.src)">
+        <div class="lab-photo-pair">
+            <figure>
+                <img src="/images/lab/sitting-1.jpg" alt="Student work area" onclick="openLightbox(this.src)">
+                <figcaption>Student work area</figcaption>
+            </figure>
+            <figure>
+                <img src="/images/lab/working-2.jpg" alt="Sample preparation bench" onclick="openLightbox(this.src)">
+                <figcaption>Sample preparation bench</figcaption>
+            </figure>
         </div>
 
     </div>
@@ -68,7 +57,10 @@
      Facility Categories
 ===================================== -->
 
-{{ range (.Pages.ByWeight.GroupByParam "category") }}
+{{ $all := .Pages.ByWeight }}
+{{ range $category := slice "Main Equipment" "Sample Preparation" "Software" "Other Equipment" }}
+{{ $items := where $all "Params.category" $category }}
+{{ $textOnly := in (slice "Software" "Other Equipment") $category }}
 
 <section class="section">
 
@@ -76,20 +68,19 @@
 
         <div class="section-header">
     
-        <h2>{{ .Key }}</h2>
+        <h2>{{ $category }}</h2>
 
         </div>
 
-        <div class="facility-grid">
+        <div class="facility-grid{{ if $textOnly }} facility-text{{ end }}">
 
-            {{ range .Pages }}
+            {{ range $items }}
 
             {{ $pageTitle := .Title }}
 
             <article class="facility-card">
 
-                <div class="facility-image-wrapper"></div>
-
+                {{ if not $textOnly }}
                 <div class="facility-image-block">
 
                     <img
@@ -107,6 +98,7 @@
                     {{ end }}
 
                 </div>
+                {{ end }}
 
                 <div class="facility-content">
 
@@ -179,7 +171,7 @@
                 <h3>Central Instrument Facility</h3>
 
                 <p>
-                    Advanced characterization and analytical instruments.
+                    Characterization and analytical instruments.
                 </p>
                 <span class="facility-link-arrow">
                 →

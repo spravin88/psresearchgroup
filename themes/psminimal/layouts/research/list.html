@@ -10,68 +10,16 @@
         </div>
 
         <h1>
-            Shaping the Future of Structural Materials
+            Research
         </h1>
 
-        <p>
-            We integrate computational materials engineering, advanced manufacturing, and experimental characterization to design next-generation structural materials for demanding engineering applications.
-        </p>
 
     </div>
 
-    <div class="hero-image">
-        <img src="/images/research-highlights/hero-current-work.jpg" alt="Microstructure characterization and DIC strain mapping — current research">
-    </div>
 
 </section>
 
-<!-- =========================
-     Research Highlights
-========================== -->
 
-<section class="section research-highlights">
-
-    <div class="container">
-
-        <div class="section-header">
-
-            <h2>
-                Research Journey
-            </h2>
-
-            <h3>
-                PhD through postdoctoral work
-            </h3>
-
-            <p>
-                Processing routes: mechanical alloying &amp; spark plasma sintering,
-                high-pressure torsion, thermo-mechanical processing, and additive
-                manufacturing.
-            </p>
-
-            <p>
-                Properties studied: thermal stability; severe deformation
-                behavior and tensile properties at cryogenic, room, and high
-                temperatures.
-            </p>
-
-        </div>
-
-        <div class="album-card" onclick="openLightbox(0)">
-            <div class="album-stack">
-                <div class="album-layer album-layer-3"></div>
-                <div class="album-layer album-layer-2"></div>
-                <img class="album-cover" src="/images/research-highlights/02-hpt-grain-refinement.jpg" alt="Research journey highlights album" loading="lazy">
-            </div>
-            <div class="album-info">
-                <span class="album-badge">6 highlights</span>
-                <span class="album-label">Research Journey Gallery</span>
-            </div>
-        </div>
-
-    </div>
-
-</section>
 
 <div class="lightbox-overlay" id="lightbox" onclick="closeLightbox(event)">
     <button class="lightbox-close" onclick="closeLightbox(event)">&times;</button>
@@ -82,16 +30,19 @@
 
 <script>
 var lightboxImages = [
-    "/images/research-highlights/02-hpt-grain-refinement.jpg",
-    "/images/research-highlights/03-heterogeneous-microstructure.jpg",
-    "/images/research-highlights/04-superplasticity.jpg",
-    "/images/research-highlights/05-hpt-consolidation.jpg",
-    "/images/research-highlights/06-cryogenic-tensile.jpg",
-    "/images/research-highlights/07-thermal-stability.jpg"
+    "/images/research-highlights/02-hpt-grain-refinement-figure.jpg",
+    "/images/research-highlights/04-superplasticity-figure.jpg",
+    "/images/research-highlights/06-cryogenic-tensile-figure.jpg"
 ];
 var lightboxIndex = 0;
 
+function openFigure(img) {
+    var box = document.getElementById('lightbox');
+    document.getElementById('lightbox-img').src = img.getAttribute('src');
+    box.classList.add('open', 'single');
+}
 function openLightbox(index) {
+    document.getElementById('lightbox').classList.remove('single');
     lightboxIndex = index;
     document.getElementById('lightbox-img').src = lightboxImages[lightboxIndex];
     document.getElementById('lightbox').classList.add('open');
@@ -109,6 +60,7 @@ document.addEventListener('keydown', function(e) {
     var lb = document.getElementById('lightbox');
     if (!lb.classList.contains('open')) return;
     if (e.key === 'Escape') closeLightbox();
+    if (lb.classList.contains('single')) return;
     if (e.key === 'ArrowLeft') navLightbox(null, -1);
     if (e.key === 'ArrowRight') navLightbox(null, 1);
 });
@@ -124,16 +76,11 @@ document.addEventListener('keydown', function(e) {
             Our Research Areas
         </h2>
 
-        <p>
-            Our research is organized around the design, fabrication, and surface
-            engineering of high-performance structural alloys — spanning
-            computational alloy design, additive manufacturing, and advanced
-            surface treatments.
-        </p>
+        
 
     </div>
 
-    <div class="research-grid">
+        <div class="research-grid">
 
         {{ $areas := where .Pages.ByWeight "Params.type" "area" }}
 
@@ -146,24 +93,6 @@ document.addEventListener('keydown', function(e) {
             <p>
                 {{ .Params.summary }}
             </p>
-
-            {{ with .Params.projects }}
-
-            <div class="research-projects">
-
-                <strong>Ongoing Projects:</strong>
-
-                <ul>
-
-                    {{ range . }}
-                        <li>{{ . }}</li>
-                    {{ end }}
-
-                </ul>
-
-            </div>
-
-            {{ end }}
 
             <div class="research-tags">
 
@@ -179,9 +108,29 @@ document.addEventListener('keydown', function(e) {
 
     </div>
 
+        <div class="research-row">
+            <figure>
+                <img src="/images/research-highlights/current-dendrite.jpg" alt="Dendritic structure (scale bar 50 µm)" tabindex="0" onclick="openFigure(this)" onkeydown="if(event.key==='Enter')openFigure(this)" loading="lazy">
+                <figcaption>Dendritic structure (scale bar 50 µm)</figcaption>
+            </figure>
+            <figure>
+                <img src="/images/research-highlights/current-grains.jpg" alt="Grain structure (scale bar 50 µm)" tabindex="0" onclick="openFigure(this)" onkeydown="if(event.key==='Enter')openFigure(this)" loading="lazy">
+                <figcaption>Grain structure (scale bar 50 µm)</figcaption>
+            </figure>
+            <figure>
+                <img src="/images/research-highlights/current-tem.jpg" alt="TEM micrograph (scale bar 100 nm)" tabindex="0" onclick="openFigure(this)" onkeydown="if(event.key==='Enter')openFigure(this)" loading="lazy">
+                <figcaption>TEM micrograph (scale bar 100 nm)</figcaption>
+            </figure>
+            <figure>
+                <img src="/images/research-highlights/current-dic.jpg" alt="DIC strain map from a tensile test" tabindex="0" onclick="openFigure(this)" onkeydown="if(event.key==='Enter')openFigure(this)" loading="lazy">
+                <figcaption>DIC strain map from a tensile test</figcaption>
+            </figure>
+        </div>
+
     </div>
 
 </section>
+
 <section class="section research-workflow">
 
     <div class="container">
@@ -194,8 +143,8 @@ document.addEventListener('keydown', function(e) {
 
         <p>
             Our research follows an integrated workflow that combines
-            computational tools, advanced processing, and experimental
-            characterization to accelerate the development of structural materials.
+            thermodynamic calculations, processing, and experimental
+            characterization to develop structural materials.
         </p>
 
     </div>
@@ -204,8 +153,8 @@ document.addEventListener('keydown', function(e) {
 
         <div class="workflow-step">
             <div class="workflow-number">1</div>
-            <h3>Computational Design</h3>
-            <p>CALPHAD, Thermo-Calc, AI-assisted alloy design</p>
+            <h3>Alloy Selection</h3>
+            <p>Thermodynamic calculations (Thermo-Calc)</p>
         </div>
 
         <div class="workflow-arrow">→</div>
@@ -229,7 +178,7 @@ document.addEventListener('keydown', function(e) {
         <div class="workflow-step">
             <div class="workflow-number">4</div>
             <h3>Performance Evaluation</h3>
-            <p>Mechanical testing and property optimization</p>
+            <p>Mechanical testing, hot corrosion, and oxidation studies</p>
         </div>
 
     </div>
@@ -265,7 +214,7 @@ document.addEventListener('keydown', function(e) {
                 <thead>
                     <tr>
                         <th>Project Title</th>
-                        <th>Funding Agency</th>
+                        <th>Agency</th>
                         <th>Value</th>
                         <th>Role</th>
                         <th>Status</th>
@@ -275,28 +224,28 @@ document.addEventListener('keydown', function(e) {
                     <tr>
                         <td>Design and development of maraging-based medium entropy alloys using additive manufacturing</td>
                         <td>DRDO</td>
-                        <td>₹110.31 Lakhs</td>
+                        <td>₹110.31&nbsp;Lakhs</td>
                         <td>PI (Co-PI: Dr. G M Karthik, IIT BHU; Dr. K. Guruvidyathri, UOH)</td>
                         <td>Ongoing</td>
                     </tr>
                     <tr>
                         <td>Development of compositionally complex alloys for laser cladding on top zone caster rolls</td>
                         <td>Tata Steel</td>
-                        <td>₹43.89 Lakhs</td>
+                        <td>₹43.89&nbsp;Lakhs (incl. GST)</td>
                         <td>PI (Co-PI: Dr. G M Karthik, IIT BHU)</td>
                         <td>Ongoing</td>
                     </tr>
                     <tr>
                         <td>Laser powder bed fusion processing of high-strength metastable beta Ti alloy Ti5553</td>
                         <td>ARDB</td>
-                        <td>₹53.9 Lakhs</td>
+                        <td>₹53.9&nbsp;Lakhs</td>
                         <td>Co-PI (PI: Dr. G M Karthik, IIT BHU; Co-PI: Dr. Pawan Sarma, IIT BHU)</td>
                         <td>Ongoing</td>
                     </tr>
                     <tr>
                         <td>Design, development, and microstructural engineering of ultra-strong maraging medium entropy alloys</td>
                         <td>SERB (Core Research Grant)</td>
-                        <td>₹41.58 Lakhs</td>
+                        <td>₹41.58&nbsp;Lakhs</td>
                         <td>PI (Co-PI: Dr. Joysurya Basu, IIT BHU)</td>
                         <td>Completed (Feb 2023 – Feb 2026)</td>
                     </tr>
@@ -310,70 +259,51 @@ document.addEventListener('keydown', function(e) {
 </section>
 
 <!-- =========================
-     Collaborations & Funding
+     Research Highlights
 ========================== -->
 
-<section class="section collaborations" id="collaborations">
+<section class="section research-highlights">
 
     <div class="container">
 
-    <div class="section-header">
+        <div class="section-header">
 
-        <h2>
-            Advancing Research Through Strategic Partnerships
-        </h2>
+            <h2>
+                PhD and Postdoctoral Research
+            </h2>
 
-        <p>
-            Our research is strengthened through collaborations with academic
-            institutions, research organizations, and industry partners, supported
-            by competitive national research funding.
-        </p>
+            <h3>
+                Work before joining IIT (BHU)
+            </h3>
 
-    </div>
+            <p>
+                Processing routes: mechanical alloying &amp; spark plasma sintering,
+                high-pressure torsion, thermo-mechanical processing, and additive
+                manufacturing.
+            </p>
 
-    <div class="collab-grid">
-
-        <!-- Collaborations -->
-
-        <div class="collab-card">
-
-            <h3>Research Collaborations</h3>
-
-            <ul>
-
-                <li>Academic Institutions</li>
-
-                <li>National Research Laboratories</li>
-
-                <li>Industrial Partners</li>
-
-                <li>International Research Collaborators</li>
-
-            </ul>
+            <p>
+                Properties studied: thermal stability; severe deformation
+                behavior and tensile properties at cryogenic, room, and high
+                temperatures.
+            </p>
 
         </div>
 
-        <!-- Funding -->
-
-        <div class="collab-card">
-
-            <h3>Funding Support</h3>
-
-            <ul>
-
-                <li>Anusandhan National Research Foundation (ANRF)</li>
-
-                <li>Defense Research and Development Organization (DRDO)</li>
-
-                 <li>Tata Steel Limited (TSL)</li>
-                
-                 <li>Indian Institute of Technology (BHU) Varanasi</li>
-
-            </ul>
-
+        <div class="research-row research-row-3">
+            <figure>
+                <img src="/images/research-highlights/02-hpt-grain-refinement-figure.jpg" alt="Microstructure after high-pressure torsion. Materials Science and Engineering A 803 (2021) 140570." tabindex="0" onclick="openLightbox(0)" onkeydown="if(event.key==='Enter')openLightbox(0)" loading="lazy">
+                <figcaption>Microstructure after high-pressure torsion. Materials Science and Engineering A 803 (2021) 140570.</figcaption>
+            </figure>
+            <figure>
+                <img src="/images/research-highlights/04-superplasticity-figure.jpg" alt="High-strain-rate superplasticity. Nature Communications 11 (2020) 2736." tabindex="0" onclick="openLightbox(1)" onkeydown="if(event.key==='Enter')openLightbox(1)" loading="lazy">
+                <figcaption>High-strain-rate superplasticity. Nature Communications 11 (2020) 2736.</figcaption>
+            </figure>
+            <figure>
+                <img src="/images/research-highlights/06-cryogenic-tensile-figure.jpg" alt="Cryogenic tensile properties. Scripta Materialia 204 (2021) 114157 and 163 (2019) 152–156." tabindex="0" onclick="openLightbox(2)" onkeydown="if(event.key==='Enter')openLightbox(2)" loading="lazy">
+                <figcaption>Cryogenic tensile properties. Scripta Materialia 204 (2021) 114157 and 163 (2019) 152–156.</figcaption>
+            </figure>
         </div>
-
-    </div>
 
     </div>
 

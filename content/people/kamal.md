@@ -9,7 +9,7 @@ type: "member"
 
 image: "/images/team/kamal.jpg"
 
-research: "Additive manufacturing of ferrous-complex concentrated alloys"
+research: "Additive manufacturing of ferrous complex concentrated alloys"
 
 education: "PhD, NIT Jamshedpur"
 

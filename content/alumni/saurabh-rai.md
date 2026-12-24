@@ -7,7 +7,7 @@ category: "M.Tech"
 name: "Saurabh Rai"
 role: "M.Tech"
 
-research: "Exploration of age-hardenable ferrous-complex concentrated alloys"
+research: "Exploration of age-hardenable ferrous complex concentrated alloys"
 
 year: 2025
 

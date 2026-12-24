@@ -1,10 +1,6 @@
-<section class="block">
+<div class="alumni-group">
 
-    <div class="section-header">
-
-        <h2>{{ .title }}</h2>
-
-    </div>
+    <h3 class="alumni-group-title">{{ .title }}</h3>
 
     <div class="alumni-grid">
 
@@ -26,11 +22,11 @@
 
                 {{ if eq .Params.category "Undergraduate" }}
 
-                    <h3>
+                    <h4>
 
                         Undergraduate Research Project{{ with .Params.year }} ({{ . }}){{ end }}
 
-                    </h3>
+                    </h4>
 
                     {{ with .Params.research }}
 
@@ -46,7 +42,7 @@
 
                     <div class="alumni-meta">
 
-                        <strong>Team Members</strong>
+                        <strong>Team Members:</strong>
 
                         <ul class="alumni-members">
 
@@ -76,7 +72,7 @@
                      Research Staff / M.Tech / IDD
                 ====================================== */}}
 
-                    <h3>
+                    <h4>
 
                         {{ with .Params.linkedin }}
 
@@ -92,7 +88,7 @@
 
                         {{ end }}
 
-                    </h3>
+                    </h4>
 
                     <div class="alumni-role">
 
@@ -100,17 +96,6 @@
 
                     </div>
 
-                    {{ with .Params.education }}
-
-                    <div class="alumni-meta">
-
-                        <strong>Education:</strong><br>
-
-                        {{ . }}
-
-                    </div>
-
-                    {{ end }}
 
                     {{ with .Params.phd_topic }}
 
@@ -154,7 +139,7 @@
 
                         <strong>
 
-                            Project{{ with $page.Params.year }} ({{ . }}){{ end }}
+                            Research Topic{{ with $page.Params.year }} ({{ . }}){{ end }}:
 
                         </strong><br>
 
@@ -170,7 +155,7 @@
 
                         <strong>
 
-                            B.Tech Thesis{{ with $page.Params.btech_year }} ({{ . }}){{ end }}
+                            B.Tech Thesis{{ with $page.Params.btech_year }} ({{ . }}){{ end }}:
 
                         </strong><br>
 
@@ -186,9 +171,21 @@
 
                         <strong>
 
-                            M.Tech Thesis{{ with $page.Params.mtech_year }} ({{ . }}){{ end }}
+                            M.Tech Thesis{{ with $page.Params.mtech_year }} ({{ . }}){{ end }}:
 
                         </strong><br>
+
+                        {{ . }}
+
+                    </div>
+
+                    {{ end }}
+
+                    {{ with .Params.education }}
+
+                    <div class="alumni-meta">
+
+                        <strong>Education:</strong><br>
 
                         {{ . }}
 
@@ -206,4 +203,4 @@
 
     </div>
 
-</section>
+</div>

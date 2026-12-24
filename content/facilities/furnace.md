@@ -1,11 +1,8 @@
 ---
 title: "Atmosphere-Controlled Furnace"
-weight: 2
+weight: 1
 image: "/images/facilities/furnace.jpg"
-category: "Processing Facilities"
+category: "Main Equipment"
 ---
 
-- **Max working temperature:** 1300 °C
-- **Volume:** 12 liters
-- **Atmosphere:** Vacuum & inert gas
-- **Data logging:** Built-in, with USB port
+1300 °C maximum temperature, 12 L volume, vacuum or inert gas atmosphere, built-in data logging with USB port.

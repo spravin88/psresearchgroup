@@ -7,7 +7,7 @@ role: "Assistant Professor"
 
 type: "pi"
 
-image: "/images/team/praveen.jpg"
+image: "/images/team/praveen-profile-2026.jpg"
 
 department: "Department of Metallurgical Engineering"
 
@@ -16,7 +16,7 @@ institution: "Indian Institute of Technology (BHU), Varanasi"
 tagline:
   - "Structural Alloys"
   - "Additive Manufacturing"
-  - "ThermoCalc"
+  - "Alloy Processing"
   - "High Temperature Degradation"
 
 education:
@@ -26,21 +26,16 @@ education:
 bio: >
   Dr. Praveen Sathiyamoorthi leads the High-Performance Structural Alloys
   Research Group at IIT (BHU), Varanasi. His research integrates
-  computational materials engineering with experimental processing and
+  thermodynamic calculations with experimental processing and
   characterization to accelerate the development of advanced structural
   alloys for demanding engineering applications.
 
 research:
-  - Computational Materials Engineering (CALPHAD & ICME)
+  - Alloy Processing and Characterization
   - Multi-Principal Element Alloys
   - Additive Manufacturing
   - Laser Cladding
   - Surface Engineering
-
-stats:
-  publications: 50
-  hindex: 37
-  bookchapters: 2
 
 faculty: "https://iitbhu.ac.in/dept/met/people/praveenmet"
 scholar: "https://scholar.google.com/citations?user=v745JdMAAAAJ&hl=en"

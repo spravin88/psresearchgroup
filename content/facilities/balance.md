@@ -1,10 +1,8 @@
 ---
 title: "Analytical Balance"
-weight: 7
+weight: 8
 image: "/images/facilities/balance.jpg"
-category: "Sample Preparation"
+category: "Other Equipment"
 ---
 
-- **Capacity:** 220 g
-- **Readability:** 0.1 mg
-- **Add-on:** Density kit
+220 g capacity, 0.1 mg readability, density kit.

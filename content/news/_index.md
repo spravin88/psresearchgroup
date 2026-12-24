@@ -1,5 +1,5 @@
 ---
-title: "NEWS"
+title: "News"
 ---
 
 ## 2026
@@ -10,7 +10,7 @@ title: "NEWS"
 
 - **December 10–12** — Kamal Bahadur Yadav presented a poster on *Effect of Cold Rolling and Annealing on the Microstructure and Tensile Behavior of an Fe-Based Complex Concentrated Alloy* at **IIM ATM 2026**, Jaipur.
 
-- **December 8** — Delivered an invited talk on *Mold flux-induced hot corrosion behavior of a Fe-based complex concentrated alloy at 750 °C* at the **6th International Structural Integrity Conference and Exhibition (i-SICE 2026)**, IISc Bengaluru.
+- **December 8** — Delivered an invited talk on *Mold flux-induced hot corrosion behavior of an Fe-based complex concentrated alloy at 750 °C* at the **6th International Structural Integrity Conference and Exhibition (i-SICE 2026)**, IISc Bengaluru.
 
 - **September** — Aditya Kumar Seth joined the research group as a doctoral research scholar.
 
@@ -49,11 +49,9 @@ Complex Alloys* in the workshop on **"Laser Cladding for TSL Applications"**, Ta
 
 - **August** — Kamal Bahadur Yadav joined the research group as Senior Research Fellow.
 
-- **April** — Tata Steel collaboration on laser cladding of complex concentrated alloys finalized (₹37.2 lakh project).
+- **April** — Tata Steel collaboration on laser cladding of complex concentrated alloys finalized (₹37.2 lakh, excluding GST).
 
 - **March** — DRDO DIA-COE proposal approved (₹110 lakh project) on additive manufacturing of high-performance alloys.
-
-- **February** — Gulab Chand Gupta discontinued from the research group.
 
 - **January** — Saurabh Rai joined the research group for his M.Tech project.
 

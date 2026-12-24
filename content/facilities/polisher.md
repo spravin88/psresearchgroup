@@ -5,5 +5,5 @@ image: "/images/facilities/polisher.jpg"
 category: "Sample Preparation"
 ---
 
-- **Loading system:** Individual & central pressure loading
-- **Sample holders:** 6
+10-inch disc, 50–600 rpm, individual (10–90 N) and central (30–350 N) pressure loading, 6 sample holders.
+

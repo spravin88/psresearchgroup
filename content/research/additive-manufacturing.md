@@ -3,7 +3,7 @@ title: "Additive Manufacturing"
 type: "area"
 weight: 3
 
-summary: "Fabricates designed high-performance structural alloys via laser-based additive manufacturing."
+summary: "Fabrication of structural alloys by laser-based additive manufacturing."
 
 keywords:
   - LPBF

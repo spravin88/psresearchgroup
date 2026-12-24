@@ -1,11 +1,8 @@
 ---
 title: "Programmable DC Power Supply"
-weight: 6
+weight: 10
 image: "/images/facilities/dc-supply.jpg"
-category: "Processing Facilities"
+category: "Other Equipment"
 ---
 
-- **Voltage:** 0–30 V
-- **Current:** 0–10 A
-- **Display resolution:** 10 mV / 1 mA
-- **Interface:** SMPS, with USB
+0–30 V, 0–10 A, 10 mV / 1 mA display resolution, SMPS with USB interface.

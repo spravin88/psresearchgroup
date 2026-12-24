@@ -1,8 +1,8 @@
 ---
 title: "Cryogenic Chamber for UTM"
-weight: 3
+weight: 2
 image: "/images/facilities/cryo-chamber.jpg"
-category: "Mechanical Testing"
+category: "Main Equipment"
 ---
 
-- **Temperature range:** 0 °C to ~ -190 °C
+Temperature range from 0 °C to about −190 °C.

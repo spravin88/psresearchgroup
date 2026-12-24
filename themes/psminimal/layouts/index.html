@@ -15,11 +15,9 @@
     </h1>
 
     <p class="hero-text">
-      We design next-generation structural alloys through computational alloy design,
-      additive manufacturing, laser cladding, and advanced microstructure engineering.
-      Our research integrates thermodynamics, processing, characterization, and
-      performance to engineer alloys for demanding service environments.
+      Our group develops Fe-based complex concentrated alloys <span style="white-space:nowrap">(Fe-CCAs)</span> for structural applications. We process these alloys by additive manufacturing, laser cladding, and thermomechanical treatment, and study how each route changes their microstructure. We then relate the microstructure to mechanical behavior and to resistance against hot corrosion and oxidation at high temperatures.
     </p>
+    <p><a href="{{ "/research/" | relURL }}">Research areas and projects</a></p>
 
   </div>
 
@@ -33,100 +31,29 @@
 
 <section class="block">
 
-  <h2>Research Areas</h2>
+  <h2>Latest News</h2>
 
-  <div class="card-grid">
-
-    {{ $areas := where .Site.RegularPages "Params.type" "area" }}
-    {{ range $areas.ByParam "weight" }}
-    <div class="card">
-      <h3>{{ .Title }}</h3>
-      <p>
-        {{ .Params.summary }}
-      </p>
-    </div>
+  <ul class="plain-list">
+    {{ with .Site.GetPage "/news" }}
+    {{ range first 3 (findRE `(?s)<li>.*?</li>` .Content) }}
+    {{ . | safeHTML }}
     {{ end }}
+    {{ end }}
+  </ul>
 
-  </div>
-
-  <div class="section-action">
-    <a href="{{ "/research/" | relURL }}" class="btn btn-secondary">
-      Explore Research
-    </a>
-  </div>
+  <a href="{{ "/news/" | relURL }}">All news</a>
 
 </section>
 
 <section class="block">
 
-  <h2>Featured Publications</h2>
+  <h2>Selected Publications</h2>
 
-  <p class="section-intro">
-    Peer-reviewed publications from Dr. Sathiyamoorthi's PhD and postdoctoral
-    research, published in leading international journals covering high-entropy
-    alloys, severe plastic deformation, additive manufacturing, and mechanical
-    behavior.
-  </p>
-
-  <div class="pub-grid">
-
-    <article class="pub-card">
-
-      <div class="pub-meta">
-        Acta Materialia • 2023
-      </div>
-
-      <h3>
-        High-density nanoprecipitates and phase reversion via maraging
-        enable ultrastrong yet strain-hardenable medium-entropy alloy
-      </h3>
-
-      <p>
-        Development of an ultrastrong medium-entropy alloy combining
-        excellent strength and strain hardening.
-      </p>
-
-    </article>
-    
-    <article class="pub-card">
-
-      <div class="pub-meta">
-        Progress in Materials Science • 2022
-      </div>
-
-      <h3>
-        High-entropy alloys with heterogeneous microstructure:
-        Processing and mechanical properties
-      </h3>
-
-      <p>
-        A comprehensive review highlighting processing strategies,
-        heterogeneous microstructures, and mechanical behavior in
-        high-entropy alloys.
-      </p>
-
-    </article>
-
-    <article class="pub-card">
-
-      <div class="pub-meta">
-        Nature Communications • 2020
-      </div>
-
-      <h3>
-        Ultrahigh high-strain-rate superplasticity in a
-        nanostructured high-entropy alloy
-      </h3>
-
-      <p>
-        Demonstrates exceptional superplasticity in a nanostructured
-        high-entropy alloy at ultrahigh strain rates.
-      </p>
-
-    </article>
-
-
-  </div>
+  <ol class="plain-list">
+    <li>Hyeonseok Kwon, <strong>Praveen Sathiyamoorthi</strong>, Manogna Karthik Gangaraju, Alireza Zargaran, Jaemin Wang, Yoon-Uk Heo, Stefanus Harjo, Wu Gong, Byeong-Joo Lee, Hyoung Seop Kim. <a href="https://doi.org/10.1016/j.actamat.2023.118810">High-density nanoprecipitates and phase reversion via maraging enable ultrastrong yet strain-hardenable medium-entropy alloy</a>. <em>Acta Materialia, 248 (2023), 118810</em>.</li>
+    <li><strong>Praveen Sathiyamoorthi</strong>, Hyoung Seop Kim. <a href="https://doi.org/10.1016/j.pmatsci.2020.100709">High-entropy alloys with heterogeneous microstructure: processing and mechanical properties</a>. <em>Progress in Materials Science, 123 (2022), 100709</em>.</li>
+    <li>Nhung Thi-Cam Nguyen, Peyman Asghari-Rad, <strong>Praveen Sathiyamoorthi</strong>, Alireza Zargaran, Chong Soo Lee, Hyoung Seop Kim. <a href="https://doi.org/10.1038/s41467-020-16601-1">Ultrahigh high-strain-rate superplasticity in a nanostructured high-entropy alloy</a>. <em>Nature Communications, 11 (2020), 1-7</em>.</li>
+  </ol>
 
   <div class="section-action">
     <a href="{{ "/publications/" | relURL }}" class="btn btn-secondary">
@@ -135,40 +62,5 @@
   </div>
 
 </section>
-
-<section class="block">
-
-  <h2>Research Infrastructure</h2>
-
-  <p class="section-intro">
-    Our research integrates computational materials engineering, advanced
-    processing, microstructural characterization, and mechanical evaluation
-    through in-house resources and collaborative research facilities.
-  </p>
-
-  <a href="{{ "/facilities/" | relURL }}" class="btn btn-secondary">
-    Explore Our Facilities
-  </a>
-
-</section>
-
-<section class="block">
-
-  <h2>Collaborations & Research Support</h2>
-
-  <p class="section-intro">
-    Our research is strengthened through academic collaborations, industry
-    partnerships, national research initiatives, and competitive research
-    funding — including IIT (BHU) Varanasi, Tata Steel, the DRDO
-    Industry–Academia Centre of Excellence, and ANRF (formerly SERB).
-  </p>
-
-  <a href="{{ "/research/#collaborations" | relURL }}" class="btn btn-secondary">
-    See Our Collaborations &amp; Funding
-  </a>
-
-</section>
-
-
 
 {{ end }}

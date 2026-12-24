@@ -1,8 +1,9 @@
 ---
 title: "Magnetic Stirrer & Hot Plate"
-weight: 7.5
+weight: 9
 image: "/images/facilities/stirrer-hotplate.jpg"
-category: "Sample Preparation"
+category: "Other Equipment"
 ---
 
-- **Use:** Solution mixing and heating for sample preparation
+300 °C maximum plate temperature, 1500 rpm maximum speed, 2 L capacity.
+

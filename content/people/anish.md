@@ -15,8 +15,6 @@ supervision: "<a href=\"https://www.iitbhu.ac.in/dept/mec/people/mkarthikmec\" t
 
 education: "M.Tech, NIT Jamshedpur"
 
-email: "anishkumarshukla.rs.mec25@iitbhu.ac.in"
-
 linkedin: "https://www.linkedin.com/in/anish-kumar-shukla-772a9581"
 
 weight: 6

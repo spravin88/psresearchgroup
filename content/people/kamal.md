@@ -13,8 +13,6 @@ research: "Additive manufacturing of ferrous complex concentrated alloys"
 
 education: "PhD, NIT Jamshedpur"
 
-email: "kamaldv109@gmail.com"
-
 linkedin: "https://www.linkedin.com/in/kamal-bahadur-yadav-09b44963/"
 
 weight: 2

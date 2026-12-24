@@ -1,13 +1,16 @@
 ---
-title: "Undergraduate Research Team"
+title: "UG Research Project (2026)"
 
-name: "Undergraduate Research Team"
+type: "alumni"
+category: "Undergraduate"
 
-role: "UG Researchers"
-
-type: "ug-team"
+name: "Manish Kumar, Muhammad Kaif, Rushi Khedkar"
 
 research: "Tensile behavior of dual-phase ferrous-complex concentrated alloys"
+
+year: 2026
+
+sort_year: 2026
 
 members:
   - name: "Manish Kumar"
@@ -18,6 +21,4 @@ members:
 
   - name: "Rushi Khedkar"
     linkedin: "https://www.linkedin.com/in/rushi-khedkar-74a179280/"
-
-weight: 5
 ---

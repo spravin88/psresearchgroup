@@ -4,7 +4,17 @@ title: "NEWS"
 
 ## 2026
 
+- **December 14** — Delivered an invited talk on *Tailoring Tensile Behavior via Microstructural Engineering in an Fe-Based Complex Concentrated Alloy* at the **International Conference on Texture and Mechanical Behaviour of Materials (ICTMBM 2026)**, IIT Kanpur.
+
+- **December 10–12** — Saurabh Sonker presented *Effect of annealing on microstructural and mechanical properties of Fe-based complex concentrated alloy* at **IIM ATM 2026**, Jaipur.
+
+- **December 10–12** — Kamal Bahadur Yadav presented a poster on *Effect of Cold Rolling and Annealing on the Microstructure and Tensile Behavior of an Fe-Based Complex Concentrated Alloy* at **IIM ATM 2026**, Jaipur.
+
+- **December 8** — Delivered an invited talk on *Mold flux-induced hot corrosion behavior of a Fe-based complex concentrated alloy at 750 °C* at the **6th International Structural Integrity Conference and Exhibition (i-SICE 2026)**, IISc Bengaluru.
+
 - **September** — Aditya Kumar Seth joined the research group as a doctoral research scholar.
+
+- **August 25** — Delivered an invited talk on *Ultrastrong yet strain-hardenable maraging based medium entropy alloy* at the **18th International Conference on Rapidly Quenched and Metastable Materials (RQ 2026)**, Busan, South Korea.
 
 - **July 17** — Delivered an invited talk on *Alloy design for Laser cladding - Compositionally
 Complex Alloys* in the workshop on **"Laser Cladding for TSL Applications"**, Tata Steel, Jamshedpur.

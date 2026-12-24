@@ -34,7 +34,16 @@
 
         <div class="news-content">
 
-            {{ .Content }}
+            {{/* Each "## year" heading in the news file becomes one group; the newest is open. */}}
+            {{ range $i, $part := after 1 (split .Content "<h2") }}
+            {{ $year := index (findRE `\d{4}` $part 1) 0 }}
+            {{ $body := replaceRE `(?s)^.*?</h2>` "" $part }}
+            {{ $body = replaceRE `<hr ?/?>` "" $body }}
+            <details class="pub-year-group"{{ if eq $i 0 }} open{{ end }}>
+                <summary>{{ $year }} <span class="pub-year-count">({{ len (findRE `<li>` $body) }})</span></summary>
+                {{ $body | safeHTML }}
+            </details>
+            {{ end }}
 
         </div>
 

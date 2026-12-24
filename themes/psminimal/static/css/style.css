@@ -3127,3 +3127,9 @@ main.container .alumni-grid { gap:28px !important; }
 main.container .alumni-group { margin-top:30px; }
 main.container .section-header + .alumni-group { margin-top:0; }
 main.container .pub-item { margin:0 !important; padding:14px 0 !important; }
+
+/* News years and alumni groups: collapsible, same look as Publications */
+main.container .pub-year-group summary { padding:12px 18px !important; }
+main.container .news-content .pub-year-group ul { margin:0 !important; padding:16px 18px 12px !important; }
+main.container .alumni-group { margin:0 0 8px !important; }
+main.container .alumni-group .alumni-grid { padding:16px 18px !important; }

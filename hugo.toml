@@ -12,7 +12,7 @@ enableRobotsTXT = true
   email = "praveen.met@iitbhu.ac.in"
   googleScholar = "https://scholar.google.com/citations?user=v745JdMAAAAJ&hl=en"
   description = "Our group develops Fe-based complex concentrated alloys (Fe-CCAs) for structural applications. We process these alloys by additive manufacturing, laser cladding, and thermomechanical treatment, and study how each route changes their microstructure."
-  images = ["/images/home-hero.jpg"]
+  images = ["/images/home-research.jpg"]
   [menu]
 
 [[menu.main]]

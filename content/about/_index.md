@@ -120,11 +120,11 @@ service:
 
     items:
 
-      - "Editorial Board Member – Scientific Reports"
+      - "Editorial Board Member – Scientific Reports (since 2025)"
 
-      - "Editorial Board Member – Metals and Materials International"
+      - "Editorial Committee Member – Metals and Materials International (since 2019)"
 
-      - "Associate Editor – Frontiers in Metals and Alloys"
+      - "Associate Editor – Frontiers in Metals and Alloys (since 2022)"
 
       - "Guest Editor – Metals"
 
@@ -136,7 +136,7 @@ awards:
 
     items:
 
-      - "POSTECH Initiative for Fostering Unicorn of Research and Innovation (PIURI), South Korea (Sep 2020 – Aug 2022)"
+      - "POSTECH Initiative for Fostering Unicorn of Research and Innovation (PIURI), South Korea (Sep 2020 – Feb 2022)"
 
       - "Korea Research Fellowship (KRF) / Brain Pool (BP) Program, National Research Foundation, South Korea (Apr 2017 – Dec 2021)"
 
